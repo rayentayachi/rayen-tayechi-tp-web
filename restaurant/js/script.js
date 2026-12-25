@@ -1,0 +1,1 @@
+document.getElementById('booking').addEventListener('submit',e=>{e.preventDefault();document.getElementById('bookingMsg').textContent='Votre demande de réservation a été enregistrée (démonstration).';e.target.reset();});
